@@ -12,7 +12,8 @@ for _, descendant in ipairs(game:GetService("CoreGui"):GetDescendants()) do
     end
 end
 
-local WindUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/silencedevs/SilenceScripts/refs/heads/main/libraries/windui/windui.luau"))()
+local WindUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/rckroques-rgb/NexusHubTeam/64629e2fb305cf1c58f24e13b03125e80ff64c4a/windui.txt"))()
+
 
 local library = WindUI
 
@@ -7673,8 +7674,6 @@ end)
 tabs.other.ReconnectSwitch:SetConfigKey("Other.AutoReconnect")
 
 tabs.other:AddLabel("Continueing Farming will require a Config Profile AND the Script in Autoexecute Folder. It does NOT work on every Executor!")
-
-tabs.other.farmingloadstring = 'loadstring(game:HttpGet("https://raw.githubusercontent.com/silencedevs/SilenceScripts/main/Scripts/MuscleLegends/Farming.luau", true))()'
 
 tabs.other:AddButton("Copy direct Farming loadstring", function()
 	if type(setclipboard) == "function" and pcall(setclipboard, tabs.other.farmingloadstring) then
